@@ -13,7 +13,6 @@ La première avec les numéros bleus. <br>
 1) L'utilisateur pourra, une fois connecté à l'ordinateur, lancer notre jeu installé sur la machine. <br>
 2) Il pourra sauvegarder ses données localement sur l'ordinateur même, occupant ainsi une place dans la mémoire de l'ordinateur hôte.
 
-OU <br>
 La deuxième avec les numéros rouges. <br>
 
 1) L'utilisateur pourra, une fois connecté à l'ordinateur, lancer notre jeu installé sur la machine. <br>
