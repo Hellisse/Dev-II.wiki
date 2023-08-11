@@ -2,7 +2,8 @@
 
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/57bb3028-0c85-43d5-9f14-64bca5520eca)
 
-## Légende : La colorimétrie du schéma représente la possibilité local, en bleu, comme la possibilité en ligne, en rouge, du fonctionnement potentiel du jeu et des enregistrements des données du joueur.
+## Légende : 
+La colorimétrie du schéma représente la possibilité local, en bleu, comme la possibilité en ligne, en rouge, du fonctionnement potentiel du jeu et des enregistrements des données du joueur.
 ## Description :
 
 Dans le schéma ci-dessus, l'utilisateur pourra, via un ordinateur, jouer à mon jeu tower defense qui sera installé sur la machine même.
