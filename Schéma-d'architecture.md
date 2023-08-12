@@ -1,6 +1,6 @@
 ## Schéma : Schéma d'architecture du projet Tower Defense 
 
-![image](https://github.com/Hellisse/Dev-II/assets/92713802/57bb3028-0c85-43d5-9f14-64bca5520eca)
+![image](https://github.com/Hellisse/Dev-II/assets/92713802/328cc2c2-6ca1-48e4-9830-603cb994f387)
 
 ## Légende : 
 La colorimétrie du schéma représente la possibilité local, en bleu, comme la possibilité en ligne, en rouge, du fonctionnement potentiel du jeu et des enregistrements des données du joueur.
