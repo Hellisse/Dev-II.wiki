@@ -63,6 +63,8 @@ Pour le contrôle :
 ```
 Pour cet exemple de code, extrait de ma page wave_management.py, vers la fin de cette page, la méthode Update est un bon exemple de contrôle car celle-ci gère la vitesse de génération des ennemies.
 
-Elle permet à l'initalisation d'avoir un rythme croissant d'apparition des ennemies, celui-ci accélère en fonction du temps mais aussi une fois la cadence maximale atteinte, par le nombre d'ennemies par apparition
+Elle permet à l'initalisation d'avoir un rythme croissant d'apparition des ennemies, celui-ci accélère en fonction du temps mais aussi, une fois la cadence maximale atteinte, par le nombre d'ennemies par apparition.
+
+
 
 
