@@ -3,6 +3,9 @@
 
 **IDE et linter** : <br>
 L'environnement de développement se passe sur Pycharm, celui-ci possède Pylint comme linter par défaut.<br>
+
+
+
 **Structure de contrôle et de données**:
 
 Pour les données: 
