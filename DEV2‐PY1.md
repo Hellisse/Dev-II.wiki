@@ -1,9 +1,9 @@
 **Pour valider les AA liés aux respects des bonnes pratiques, voici les différents exemples dans mon code.**
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/f38f23bd-f6fc-4e6b-9ae1-9329060b148b)
 
-**IDE et linter : **
+**IDE et linter :**
 L'environnement de développement se passe sur Pycharm, celui-ci possède Pylint comme linter par défaut
-**Structure de contrôle et de données : **
+**Structure de contrôle et de données :**
 
 L'application respecte bien les différentes structures imposées ainsi que l'orienté objet.<br>
 
