@@ -130,13 +130,20 @@ De plus, j'ai fait en sorte que le code des différentes classes respecte les re
 
 Dans ma page enemy.py, les trois types d'ennemies permettent de remplir les points lié aux principes OO à savoir:
 
-**Héritage**: Nous possédons une classe parente "Ennemy", qui donne naissance à trois types d'ennemies distincts, les Slow, Regular et Fast.
+**Héritage**: <br>
+
+Nous possédons une classe parente "Ennemy", qui donne naissance à trois types d'ennemies distincts, les Slow, Regular et Fast.
 
 Ils héritent tout trois des caractéristiques de leur parent mais en adaptant leur valeurs en fonction des spécificités de l'ennemie en question.
 
-**Encapsulation**: Les méthodes liées aux ennemies sont encapsulées dans une classe appropriée, grâce à la méthode super().__init()__ nous sommes sûr de l'appel du constructeur et de la structure des enfants.
+**Encapsulation**:<br>
 
-**Surcharge de méthode: La méthode get_color() est surchargée car dans chaque classe enfant, elle est appelé et on attribue une nouvelle couleur en fonction du type d'ennemie
+Les méthodes liées aux ennemies sont encapsulées dans une classe appropriée, grâce à la méthode super().__init()__ nous sommes sûr de l'appel du constructeur et de la structure des enfants.
+
+**Surcharge de méthode**:<br>
+
+La méthode get_color() est surchargée car dans chaque classe enfant, elle est appelé et on attribue une nouvelle couleur en fonction du type d'ennemi<br>
+
 ```python
 
 class Enemy(ABC):
