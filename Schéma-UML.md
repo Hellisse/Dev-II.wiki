@@ -1,3 +1,9 @@
+## Validation des AAs liées : 
+
+![image](https://github.com/Hellisse/Dev-II/assets/92713802/d8f9d16c-a23f-4258-8a7b-6b7f18654c78)
+
+
+
 ## Schéma UML
 
 https://www.figma.com/file/2H7WHV4rKZIcY3pPzg5n8o/UML-diagram-(Community)?type=whiteboard&node-id=0-1&t=ecHcyFldE6SGifFk-0
