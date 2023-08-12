@@ -1,5 +1,4 @@
-
-# Pour valider les AA liés aux respects des bonnes pratiques, voici les différents exemples dans mon code.
+**Pour valider les AA liés aux respects des bonnes pratiques, voici les différents exemples dans mon code.**
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/f38f23bd-f6fc-4e6b-9ae1-9329060b148b)
 
 
