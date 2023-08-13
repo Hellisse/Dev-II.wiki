@@ -111,10 +111,13 @@ Tout d'abord deux grandes éventualités sont à prendre en compte, l'ennemie es
 
 
 
-<img src="https://github.com/Hellisse/Dev-II/assets/92713802/e90d72af-8530-43e8-8fc3-6f7e1fdcef5c" alt="Tableau de robustesse" width="600" height="400">
-
+<img src="https://github.com/Hellisse/Dev-II/assets/92713802/ecdf97bc-52af-487d-8355-a27badb87236" alt="Tableau de robustesse" width="600" height="400">
 
 ## Explication 2 : 
 
-Dans cet exemple, la tableau représente le cycle de vie de notre jeu avec son initialisation, ses adaptations aux changements possibles dû à nos interactions avec le jeu, comme par exemple le système d'upgrade d'attributs, le dynamisme des vagues d'ennemies mais aussi par la gestion d'événements comme le clic sur les boutons d'augmentation ou pour fermer la fenêtre.
+Dans cet exemple, la tableau représente différents exemples pour tester la robustesse de la méthode click_action()
+
+En effet cette méthode permet à la validation de l'augmentation de l'attribut, seulement si le joueur a assez d'argent.
+Dans le cas contraire, l'argent devient rouge pour symboliser un manque de fond.
+Si la méthode est effectuée sans le contexte de joueur ou d'argent, elle renvoie une erreur afin d'éviter les bugs
 
