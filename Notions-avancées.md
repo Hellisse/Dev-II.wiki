@@ -11,7 +11,7 @@
 
 ## Travail sur différentes branches afin d'optimiser le workflow
 
-![URL]https://github.com/Zwarmex/Project-dev-3
+https://github.com/Zwarmex/Project-dev-3
 
 Lors de mon projet en Dev III, nous avions chacun notre branche afin de réaliser les US persos, et différents aspects du projet, en parallèle afin que l'état d'avancement individuel n'impact pas l'avancé du projet.
 
