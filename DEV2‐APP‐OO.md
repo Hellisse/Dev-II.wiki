@@ -1,4 +1,4 @@
-# Validation des AAs liés suivants : 
+**Validation des AAs liés suivants : **
 
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/5ac4329b-ae72-4c51-9256-1865d4d8c6ff)
  
