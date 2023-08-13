@@ -6,7 +6,7 @@
 
 
 ## Fonctions Lambda et les Filtres : 
-**Pour Lambda :**
+**Pour Lambda :**<br>
 Tout d'abord dans la classe BattleSystem, lambda est utilisé comme clef afin de trouver l'ennemie le plus proche du joueur.
 
 
