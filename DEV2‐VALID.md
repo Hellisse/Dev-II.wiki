@@ -96,13 +96,25 @@ if __name__ == '__main__':
 ```
 # Tableaux Input/Output d'une spécification :
 
-Pour vérifier la robustesse de ma classe BattleSystem, j'ai pris en compte les différentes éventualités possibles d'entrées avec la sortie associée.
+Pour vérifier la robustesse de ma classe BattleSystem, j'ai pris en compte les différentes éventualités possibles d'entrées avec la sortie associée.<br>
+
 <img src="https://github.com/Hellisse/Dev-II/assets/92713802/390fc6ef-c60f-44d7-b755-08fa93fad6bd" alt="Tableau de robustesse" width="600" height="400">
 
-## Explication: 
+## Explication 1 : 
 
 Tout d'abord deux grandes éventualités sont à prendre en compte, l'ennemie est-il vivant ou mort ? S'il est mort, la méthode update(), le fera disparaître de l'écran et l'effacera de la liste des ennemies sinon :
  
 1. L'ennemie est hors de portée, aucune attaque ne sera donc faite.
 2. L'ennemi est à portée et le plus proche, le système de combat va donc se déclencher en prenant en compte les points de vie de l'ennemie ainsi que les statistiques du joueur.
 3. l'ennemi est à portée mais n'est pas le plus proche du joueur, il sera alors rangé dans la liste d'ennemie en attendant que sa distance avec le joueur soit la plus courte parmis la liste d'ennemie.
+4. Enfin, il se peut également, si le joueur est trop fort par rapport à la génération d'ennemie, qu'aucun n'ennemie ne soit encore là, aucune attaque ne se fera car la liste d'ennemie est vide
+
+
+
+<img src="![image](https://github.com/Hellisse/Dev-II/assets/92713802/e277d4c1-1b59-4703-b5d1-f5ff89ae6f25)" alt="Tableau de robustesse" width="600" height="400">
+
+
+## Explication 2 : 
+
+Dans cet exemple, la tableau représente le cycle de vie de notre jeu avec son initialisation, ses adaptations aux changements possibles dû à nos interactions avec le jeu, comme par exemple le système d'upgrade d'attributs, le dynamisme des vagues d'ennemies mais aussi par la gestion d'événements comme le clic sur les boutons d'augmentation ou pour fermer la fenêtre.
+
