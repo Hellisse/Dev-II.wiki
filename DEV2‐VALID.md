@@ -3,7 +3,7 @@
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/71cddee0-d493-4788-9014-c3605e61b43b)
 
 
-## Tests unitaires : 
+# Tests unitaires : 
 
 J'ai créé un test unitaire en lien avec le wavemanagement, plus précisément en lien avec la création d'ennemie.
 Le test unitaire a pour but de récréer une simulation de la génération d'ennemie, vérifier que les ennemies comportes bien les caractéristiques voulues et qu'elles sont bien associées au bon type d'ennemie. Il se base sur un tableau de valeurs représentant les différentes classes d'ennemies.
@@ -94,8 +94,15 @@ if __name__ == '__main__':
     unittest.main()
 
 ```
-## Tableaux Input/Output d'une spécification :
+# Tableaux Input/Output d'une spécification :
 
 Pour vérifier la robustesse de ma classe BattleSystem, j'ai pris en compte les différentes éventualités possibles d'entrées avec la sortie associée.
-![image](https://github.com/Hellisse/Dev-II/assets/92713802/390fc6ef-c60f-44d7-b755-08fa93fad6bd)
 <img src="https://github.com/Hellisse/Dev-II/assets/92713802/390fc6ef-c60f-44d7-b755-08fa93fad6bd" alt="Tableau de robustesse" width="600" height="400">
+
+## Explication: 
+
+Tout d'abord deux grandes éventualités sont à prendre en compte, l'ennemie est-il vivant ou mort ? S'il est mort, la méthode update(), le fera disparaître de l'écran et l'effacera de la liste des ennemies sinon :
+ 
+1. L'ennemie est hors de portée, aucune attaque ne sera donc faite.
+2. L'ennemi est à portée et le plus proche, le système de combat va donc se déclencher en prenant en compte les points de vie de l'ennemie ainsi que les statistiques du joueur.
+3. l'ennemi est à portée mais n'est pas le plus proche du joueur, il sera alors rangé dans la liste d'ennemie en attendant que sa distance avec le joueur soit la plus courte parmis la liste d'ennemie.
