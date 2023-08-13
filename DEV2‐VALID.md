@@ -111,7 +111,7 @@ Tout d'abord deux grandes éventualités sont à prendre en compte, l'ennemie es
 
 
 
-<img src="![image](https://github.com/Hellisse/Dev-II/assets/92713802/e277d4c1-1b59-4703-b5d1-f5ff89ae6f25)" alt="Tableau de robustesse" width="600" height="400">
+<img src="https://github.com/Hellisse/Dev-II/assets/92713802/e90d72af-8530-43e8-8fc3-6f7e1fdcef5c" alt="Tableau de robustesse" width="600" height="400">
 
 
 ## Explication 2 : 
