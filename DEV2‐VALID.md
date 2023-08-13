@@ -6,7 +6,10 @@
 Tests unitaires : 
 
 J'ai créé un test unitaire en lien avec le wavemanagement, plus précisément en lien avec la création d'ennemie.
-Le test unitaire a pour but de récréer une simulation de la génération d'ennemie, vérifier que les ennemies comportes bien les caractéristiques voulues et qu'elles sont bien associées au bon type d'ennemie. Si les tests sont satisfaisant la console nous renvoie un OK avec la catégorie testée.
+Le test unitaire a pour but de récréer une simulation de la génération d'ennemie, vérifier que les ennemies comportes bien les caractéristiques voulues et qu'elles sont bien associées au bon type d'ennemie. Il se base sur un tableau de valeurs représentant les différentes classes d'ennemies.
+
+
+Si les tests sont satisfaisant la console nous renvoie un OK avec la catégorie testée.
 ```python
 import unittest
 from unittest.mock import Mock
