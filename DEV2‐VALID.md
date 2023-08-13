@@ -3,7 +3,7 @@
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/71cddee0-d493-4788-9014-c3605e61b43b)
 
 
-Tests unitaires : 
+##Tests unitaires : 
 
 J'ai créé un test unitaire en lien avec le wavemanagement, plus précisément en lien avec la création d'ennemie.
 Le test unitaire a pour but de récréer une simulation de la génération d'ennemie, vérifier que les ennemies comportes bien les caractéristiques voulues et qu'elles sont bien associées au bon type d'ennemie. Il se base sur un tableau de valeurs représentant les différentes classes d'ennemies.
