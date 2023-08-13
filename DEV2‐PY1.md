@@ -1,15 +1,15 @@
 **Pour valider les AA liés aux respects des bonnes pratiques, voici les différents exemples dans mon code.**
 
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/f38f23bd-f6fc-4e6b-9ae1-9329060b148b)
-## IDE et linter : <br>
+# IDE et linter : <br>
 
 L'environnement de développement se passe sur Pycharm, celui-ci possède Pylint comme linter par défaut.<br>
 
 
 
-## Structure de contrôle et de données:
+# Structure de contrôle et de données:
 
-# Pour les données: 
+## Pour les données: 
 
 ```python
 
@@ -44,7 +44,7 @@ class Player:
 Dans le code ci-joint, extrait du fichier player.py dans le projet Tower Defense, nous constatons comment mes données, à savoir, les caractéristiques du joueur, sont structurées dans mon code, elles sont toutes déclarées de manière claire et restent modulables.
 
 
-# Pour le contrôle :
+## Pour le contrôle :
 
 ```python
     def update(self):
