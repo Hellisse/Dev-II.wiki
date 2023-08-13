@@ -98,4 +98,4 @@ if __name__ == '__main__':
 
 Pour vérifier la robustesse de ma classe BattleSystem, j'ai pris en compte les différentes éventualités possibles d'entrées avec la sortie associée.
 ![image](https://github.com/Hellisse/Dev-II/assets/92713802/390fc6ef-c60f-44d7-b755-08fa93fad6bd)
-<img src="https://github.com/Hellisse/Dev-II/assets/92713802/390fc6ef-c60f-44d7-b755-08fa93fad6bd" alt="Tableau de robustesse" width="300" height="300">
+<img src="https://github.com/Hellisse/Dev-II/assets/92713802/390fc6ef-c60f-44d7-b755-08fa93fad6bd" alt="Tableau de robustesse" width="600" height="400">
