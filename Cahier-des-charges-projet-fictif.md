@@ -18,14 +18,14 @@ Le projet consiste à concevoir et développer un outil de gestion et de surveil
 ## 3. Objectif du Projet
 
 ### 3.1 Justification
-Le projet vise à répondre au besoin du client de simplifier la maintenance de ses sites web tout en améliorant leur performance. Cela permettra d'optimiser le temps et les ressources consacrés à la maintenance.
+Les besoins du client sont de simplifier la maintenance de ses sites web tout en améliorant leur performance. Cela permettra d'optimiser le temps et les ressources consacrés à la maintenance.
 
 ### 3.2 Valeur Attendue
-Le projet vise à apporter une valeur significative au client en réduisant les coûts de maintenance, en améliorant la disponibilité des sites web, et en permettant une gestion centralisée de tous les sites.
+Le projet vise à apporter une valeur significative au client en réduisant le temps consacré à la maintenance, en améliorant la disponibilité des sites web, et en permettant une gestion centralisée de tous les sites grâce à un interface.
 
 ## 4. Profil des Utilisateurs
 
-Les utilisateurs concernés par le besoin sont principalement les administrateurs du client, responsables de la maintenance et de la surveillance des sites web.
+Les utilisateurs concernés est principalement la cliente, qui aura le rôle d'administratrice.
 
 ## 5. Fonctionnalités
 
