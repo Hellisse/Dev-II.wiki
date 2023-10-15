@@ -82,6 +82,4 @@ Le projet sera géré selon une approche Agile, avec des itérations. Les étape
 
 Le MVP pour la première itération sera une interface de surveillance en temps réel pour les sites web du client, avec la possibilité de recevoir des notifications en cas de problème.
 
----
-
-Ce cahier des charges est conçu pour définir les bases du projet de développement informatique en accord avec les besoins et les objectifs du client. Il servira de référence tout au long du projet pour s'assurer que les objectifs sont atteints et que les parties prenantes sont informées des différentes étapes.
+Il sera délivrable au bout de la 4ème itération soit juste après les vacances de Toussaint.
