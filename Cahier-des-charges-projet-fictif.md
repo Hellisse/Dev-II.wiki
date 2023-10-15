@@ -12,10 +12,8 @@ Bien sûr, voici le cahier des charges mis à jour avec les critères de qualit�
 ### 1.2 Le Besoin du Client
 Le client souhaite améliorer la gestion et la maintenance de ses sites web, qui sont de nature variée, en allant des sites statiques aux sites dynamiques. La maintenance actuelle prend beaucoup de temps, ce qui entraîne des problèmes opérationnels.
 
-## 2. Parties Prenantes
-
-- **Client** : [Nom du Client]
-- **Prestataires** : [Si des prestataires externes sont impliqués]
+### 2 Description du Projet
+Le projet consiste à concevoir et développer un outil de gestion et de surveillance centralisée des sites web du client. Cet outil permettra aux administrateurs de surveiller en temps réel l'état de chaque site, de recevoir des notifications en cas de dysfonctionnement ou de performances insatisfaisantes, d'investiguer les problèmes spécifiques à chaque site via une interface en ligne de commande, de gérer de manière centralisée les configurations variables des sites, et de disposer d'un tableau de bord offrant une vue globale des sites surveillés.
 
 ## 3. Objectif du Projet
 
