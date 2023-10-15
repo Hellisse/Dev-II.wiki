@@ -5,9 +5,9 @@ Bien sûr, voici le cahier des charges mis à jour avec les critères de qualit�
 ## 1. Contexte de la Problématique
 
 ### 1.1 Le Client
-- **Nom de l'Entreprise** : [Nom de l'Entreprise du Client]
-- **Secteur d'Activité** : [Secteur d'Activité du Client]
-- **Description** : [Brève description de l'entreprise du client]
+- **Nom** : Geraldine Durant
+- **Secteur d'Activité** : Développement informatique
+- **Description** : Indépendante 
 
 ### 1.2 Le Besoin du Client
 Le client souhaite améliorer la gestion et la maintenance de ses sites web, qui sont de nature variée, en allant des sites statiques aux sites dynamiques. La maintenance actuelle prend beaucoup de temps, ce qui entraîne des problèmes opérationnels.
