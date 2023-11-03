@@ -86,11 +86,16 @@ Le projet sera géré selon une approche Agile, avec des itérations d'une duré
 ## 9. Budget
 Le budget du projet sera défini en fonction de la durée totale du projet, du nombre de ressources humaines et matérielles nécessaires, ainsi que des coûts d'infrastructure. Une estimation précise du budget sera élaborée au début du projet.
 
-## 10. Minimum Viable Product (MVP)
 
-Le MVP pour la première itération sera une interface de surveillance en temps réel pour les sites web du client, avec la possibilité de recevoir des notifications en cas de problème. Il permettra également la gestion basique des sites, y compris l'
 
-ajout et la suppression. Des fonctionnalités avancées telles que l'investigation avancée et la gestion centralisée des configurations seront développées au fil des itérations ultérieures.
+## 10. MVP (Minimum Viable Product)
+
+Le MVP du projet se compose d'une interface de surveillance en temps réel pour les sites web de Geraldine Durant. Cette interface permettra à l'administratrice de réaliser les actions suivantes :
+- Surveiller en temps réel l'état de chaque site.
+- Recevoir des notifications immédiates en cas de dysfonctionnement ou de performances insatisfaisantes.
+- Ajouter ou supprimer des sites de la surveillance.
+
+Le MVP fournit une vue essentielle pour garantir le bon fonctionnement des sites web, simplifiant ainsi la gestion et la maintenance. Les fonctionnalités plus avancées, telles que l'investigation détaillée et la gestion centralisée des configurations, seront ajoutées dans les itérations ultérieures. Avec le MVP, l'administratrice dispose d'un outil de base pour améliorer la gestion de ses sites tout en assurant leur disponibilité et leur performance.
 
 ## 11. Durée du Projet
 
