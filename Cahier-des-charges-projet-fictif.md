@@ -85,7 +85,7 @@ Le projet sera géré selon une approche Agile, avec des itérations d'une duré
 
 ## 9. Budget
 
-Le budget du projet est estimé à 1000 euros. Cette estimation comprend les coûts liés aux ressources humaines, à l'infrastructure, et aux éventuels frais annexes. Voici une répartition approximative du budget :
+Le budget du projet est estimé à 10000 euros. Cette estimation comprend les coûts liés aux ressources humaines, à l'infrastructure, et aux éventuels frais annexes. Voici une répartition approximative du budget :
 
 1. **Ressources Humaines** (50% du budget) : Cette part du budget sera allouée aux développeurs, designers et autres membres de l'équipe travaillant sur le projet. Les coûts de main-d'œuvre incluront les salaires, les honoraires des consultants, et les avantages sociaux.
 
