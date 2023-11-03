@@ -103,4 +103,4 @@ Le MVP fournit une vue essentielle pour garantir le bon fonctionnement des sites
 
 ## 11. Durée du Projet
 
-Le projet devrait être achevé dans un délai de 6 mois à partir du lancement, avec des itérations de 2 semaines chacune. La date de livraison du MVP est prévue après 4 itérations, soit juste après les vacances de Toussaint. Le budget final sera précisé après l'évaluation des ressources nécessaires.
+Le projet devrait être achevé dans un délai de 6 mois à partir du lancement, avec des itérations de 2 semaines chacune. La date de livraison du MVP est prévue après 4 itérations, soit juste après les vacances de Toussaint
