@@ -84,8 +84,12 @@ Le projet sera géré selon une approche Agile, avec des itérations d'une duré
 - Budget estimé en fonction du nombre d'itérations, du nombre de ressources nécessaires, et des coûts liés à l'infrastructure.
 
 ## 9. Budget
-Le budget du projet sera défini en fonction de la durée totale du projet, du nombre de ressources humaines et matérielles nécessaires, ainsi que des coûts d'infrastructure. Une estimation précise du budget sera élaborée au début du projet.
 
+1. **Ressources Humaines** (50% du budget) : Cette part du budget sera allouée aux développeurs, designers et autres membres de l'équipe travaillant sur le projet. Les coûts de main-d'œuvre incluront les salaires, les honoraires des consultants, et les avantages sociaux.
+
+2. **Infrastructure et Outils de Développement** (30% du budget) : Les coûts liés à l'infrastructure comprennent l'hébergement des serveurs, l'achat de licences de logiciels, et tout autre outil ou ressource nécessaire pour le développement, le test et le déploiement de l'application.
+
+3. **Frais de Gestion et Autres Frais** (20% du budget) : Cette portion du budget couvrira les frais de gestion de projet, les coûts liés aux réunions avec la cliente, les frais de déplacement, et d'autres dépenses imprévues qui pourraient survenir en cours de projet.
 
 
 ## 10. MVP (Minimum Viable Product)
