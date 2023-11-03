@@ -1,4 +1,4 @@
-# Cahier des Charges - Projet de Développement Informatique (Version Précisée)
+# Cahier des Charges - Projet de Développement Informatique
 
 ## 1. Contexte de la Problématique
 
