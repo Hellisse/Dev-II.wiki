@@ -40,4 +40,4 @@ Il adopte de nombreuses valeurs dites "agile" que ça soit par sa forme itérati
 - [Modèle en V](https://fr.wikipedia.org/wiki/Cycle_en_V)
 - [Modèle en cascade](https://blog-gestion-de-projet.com/modele-en-cascade/)
 - [Qu'est-ce que le modèle SDLC ou Waterfall ?](https://www.guru99.com/fr/what-is-sdlc-or-waterfall-model.html)
-- [Notion de projet - PDF de cours](https://moodle.ephec.be/pluginfile.php/608344/mod_resource/content/0/1_notion_projet.pdf) (référence au PDF fourni)
+- [Notion de projet - PDF de cours](https://moodle.ephec.be/pluginfile.php/608344/mod_resource/content/0/1_notion_projet.pdf)
