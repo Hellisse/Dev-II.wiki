@@ -35,7 +35,7 @@ Le modèle en spirale est itératif, permettant des améliorations continues à 
 Il permet de mettre l'accent sur les rencontres clients, petit à petit, où le projet prendrait forme par petite présentation de modules séparées et non plus par une grande présentation de fin où le projet serait présenté, déjà complet.
 Il adopte de nombreuses valeurs dites "agile" que ça soit par sa forme itérative, sa gestion du risque ou sa flexibilité.
 
-**Bibliographie : **
+**Bibliographie :**
 - [Schéma](https://whimsical.com/cycles-et-modeles-HP6imbyYMspGHHJvzKjxgJ)
 - [Modèle en V](https://fr.wikipedia.org/wiki/Cycle_en_V)
 - [Modèle en cascade](https://blog-gestion-de-projet.com/modele-en-cascade/)
