@@ -1,6 +1,8 @@
 # Sketchnote sur les 3 types de gestions de projets et le cycle de vie d'un projet informatique :
 
-**La sketchnote illustre visuellement les trois approches distinctes de gestion de projets informatiques et les phases de vie d'un projet informatique.**
+**Ce sketchnote illustre visuellement les trois approches distinctes de gestion de projets informatiques et les phases de vie d'un projet informatique.**
+![image](https://github.com/Hellisse/Dev-II/assets/92713802/278a0b55-4320-446c-a6b2-e89d1c06de18)
+
 
 ## Explication sur le cycle de vie d'un projet en informatique :
 Les différentes étapes du cycle de vie d'un projet informatique peuvent être décrites telles que : 
